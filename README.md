@@ -9,7 +9,7 @@ The repository includes two circuit schematics to demonstrate the progression fr
 ### 1. Dual-Supply Concept (Theoretical & Easy to Understand)
 Uses a symmetric +/- 5V supply. This demonstrates the pure op-amp amplification (gain) and active filtering without the complexity of DC offsets and virtual grounds. It is the best starting point to understand the core AC logic of the circuit.
 
-![Theoretical Schematic with Dual Supply](schema_dual.png)
+![Theoretical Schematic with Dual Supply](schema_dual.png.jpeg)
 
 ---
 
@@ -21,7 +21,7 @@ This is the main circuit built and tested for this project. Since microcontrolle
 * Provides a stable **Total Gain of ~26 dB** (approx. 20x amplification).
 * Features an output AC coupling stage that re-centers the final audio signal at exactly **1.65V**, placing it perfectly in the middle of a 3.3V ADC reading window.
 
-![Practical Schematic with Single 5V Supply](schema_5v.png)
+![Practical Schematic with Single 5V Supply](schema_5v.png.jpeg)
 
 ## Firmware (ATmega328P Assembly)
 
